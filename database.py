@@ -1,4 +1,4 @@
-#here database code
+#here is my database code
 from motor.motor_asyncio import AsyncIOMotorClient
 from app.config import settings
 
