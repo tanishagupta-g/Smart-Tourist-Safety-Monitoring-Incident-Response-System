@@ -29,7 +29,7 @@ async def update_location(location: TouristLocation):
         last_seen_minutes=70,
         route_deviation_km=12
     )
-
+#here just retun value
     return {
         "location_saved": True,
         "restricted_zone": restricted,
